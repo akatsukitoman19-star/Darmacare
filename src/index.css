@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Poppins", "Inter", sans-serif;
+  
+  --color-gold-50: #fbf8f2;
+  --color-gold-100: #f7eed8;
+  --color-gold-200: #ebdbaa;
+  --color-gold-300: #dcbfa2;
+  --color-gold-400: #c9a473;
+  --color-gold-500: #b98e59;
+  --color-gold-600: #a57843;
+  --color-gold-700: #8c6032;
+  --color-gold-800: #734d26;
+  --color-gold-900: #59391a;
+  --color-gold-950: #291807;
+  
+  --animate-float: float 4s ease-in-out infinite;
+  --animate-pulse-slow: pulseSlow 3s infinite;
+  --animate-fade-in-up: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes pulseSlow {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(74, 222, 128, 0.7);
+  }
+  50% {
+    opacity: .95;
+    transform: scale(1.05);
+    box-shadow: 0 0 0 15px rgba(74, 222, 128, 0);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #ffffff;
+  color: #1f2937;
+  overflow-x: hidden;
+}
+
+/* Custom scrollbar styling for high-end aesthetic */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #fbf8f2;
+}
+::-webkit-scrollbar-thumb {
+  background: #b98e59;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #a57843;
+}
+
+.skew-bg-gold {
+  background: linear-gradient(135deg, #fbf8f2 0%, #f7eed8 100%);
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #a57843 0%, #b98e59 50%, #c9a473 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+

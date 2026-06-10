@@ -1,0 +1,6 @@
+{
+  "name": "Dermacare Skin Clinic",
+  "description": "A premium luxury dermatology and aesthetic skin clinic website featuring expert doctor profiles, advanced treatments, automated appointments, and interactive luxury styling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
